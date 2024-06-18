@@ -4,8 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon",
-    "start": "nodemon server.js",
+    "dev": "node init && nodemon",
+    "start": "node init && nodemon server.js",
     "swagger": "node app/swagger/swagger.js",
     "test": "jest --detectOpenHandles --coverage"
   },
